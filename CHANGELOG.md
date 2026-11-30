@@ -1,3 +1,15 @@
+# [2.0.0](https://github.com/X7SEBASTAN7X/lab8/compare/v1.1.1...v2.0.0) (2026-11-30)
+
+
+### Features
+
+* added question on readme ([58334f3](https://github.com/X7SEBASTAN7X/lab8/commit/58334f31ff9021a7e9bb892a8baf89617c675a27))
+
+
+### BREAKING CHANGES
+
+* new major version please
+
 ## [1.1.1](https://github.com/X7SEBASTAN7X/lab8/compare/v1.1.0...v1.1.1) (2026-11-30)
 
 
