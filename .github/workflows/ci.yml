@@ -4,19 +4,20 @@ on:
     branches:
       - main
   
-  release:
-    name: Release
+  pull_request:
+    branches:
+      - main
+  
+jobs:
+  semantic-release:
+    name: Semantic Release
     runs-on: ubuntu-latest
-    
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     permissions:
       contents: write
       issues: write
       pull-requests: write
 
-jobs:
-  semantic-release:
-    name: Semantic Release
-    runs-on: ubuntu-latest
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
