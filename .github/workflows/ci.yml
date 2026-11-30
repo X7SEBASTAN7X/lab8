@@ -1,5 +1,4 @@
 name: Semantic Release
-# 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
 on: 
   push:
     branches:
