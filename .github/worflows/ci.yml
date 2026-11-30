@@ -1,0 +1,35 @@
+name: Semantic Release
+# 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
+on: 
+  push:
+    branches:
+      - main
+  
+  release:
+    name: Release
+    runs-on: ubuntu-latest
+    
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+        
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with: 
+          node-version: '26'
+          cache: 'npm'
+
+      - name: install dependencies
+        run: npm ci
+
+      - name: Release
+        run: npx semantic-release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
