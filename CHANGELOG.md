@@ -1,0 +1,15 @@
+# 1.0.0 (2026-11-30)
+
+
+### Bug Fixes
+
+* corrected permissions for semantic-release ([a19838a](https://github.com/X7SEBASTAN7X/lab8/commit/a19838ad28b7d677e585acfa9f5d4f6eed457863))
+* patch on semantic release ([432ad39](https://github.com/X7SEBASTAN7X/lab8/commit/432ad39a8a2302cd96e52a48b71609549a6af008))
+* removed my token and added packages ([cc7c73f](https://github.com/X7SEBASTAN7X/lab8/commit/cc7c73f9ab4c222edf38b8fc768d00817654ca84))
+
+
+### Features
+
+* added renovate bot and semantic-release ([76859f0](https://github.com/X7SEBASTAN7X/lab8/commit/76859f04d8c9aabb5a48e245c7fdaf938f6dc7b2))
+* added renovate bot and semantic-release ([6a9d2bd](https://github.com/X7SEBASTAN7X/lab8/commit/6a9d2bd7833fa4656b42f9d7d8e6394de1bff12d))
+* random speed jittering when colliding with walls ([2b49989](https://github.com/X7SEBASTAN7X/lab8/commit/2b4998983d3fb056a895dd2b44423a20504c6f66))
