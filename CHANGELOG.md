@@ -1,3 +1,11 @@
+## [1.1.1](https://github.com/X7SEBASTAN7X/lab8/compare/v1.1.0...v1.1.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* added read me ([f271f48](https://github.com/X7SEBASTAN7X/lab8/commit/f271f4868a209e7c451527570089529a5b99e47b))
+* added welcome on readme ([be0e30f](https://github.com/X7SEBASTAN7X/lab8/commit/be0e30f516620a7cbc3913919177cc22c9420048))
+
 # [1.1.0](https://github.com/X7SEBASTAN7X/lab8/compare/v1.0.0...v1.1.0) (2026-11-30)
 
 
