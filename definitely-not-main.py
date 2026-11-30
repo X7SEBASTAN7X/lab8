@@ -6,6 +6,8 @@ import time
 
 import pygame
 
+#AMAZING COMMENT
+
 WINDOW_WIDTH = 1280
 WINDOW_HEIGHT = 720
 BACKGROUND_COLOR = (20, 24, 30)
