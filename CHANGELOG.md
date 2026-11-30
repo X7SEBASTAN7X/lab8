@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/X7SEBASTAN7X/lab8/compare/v1.0.0...v1.1.0) (2026-11-30)
+
+
+### Features
+
+* added tests ([29e14d4](https://github.com/X7SEBASTAN7X/lab8/commit/29e14d4eb4eda88389821b13a716b22fd1aad1e3))
+
 # 1.0.0 (2026-11-30)
 
 
